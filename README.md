@@ -6,6 +6,12 @@ O NullBank é um projeto de portfólio inspirado em plataformas bancárias digit
 
 A aplicação tem como proposta simular funcionalidades de um banco digital, oferecendo uma experiência intuitiva para gerenciamento de contas e realização de operações bancárias.
 
+**Links dos documentos**
+
+Documento de Vião: https://docs.google.com/document/d/1F4L69QR5HhAOIZc_KBJuknfE66YSt3sv/edit?usp=drive_link&ouid=102813745803952266264&rtpof=true&sd=true
+
+Prototipos:
+
 > 🚧 **Status do projeto:** Em desenvolvimento.
 
 ---
@@ -24,49 +30,6 @@ O projeto também busca desenvolver habilidades relacionadas a:
 - Implementação de regras de negócio e validações.
 - Aplicação de boas práticas de desenvolvimento.
 - Versionamento de código utilizando Git e GitHub.
-
-## ✨ Funcionalidades
-
-O sistema contará com funcionalidades inspiradas em operações comuns de um banco digital.
-
-### 👤 Gerenciamento de usuários
-- [ ] Cadastro de usuários.
-- [ ] Autenticação e login.
-- [ ] Logout.
-- [ ] Consulta e atualização de dados cadastrais.
-- [ ] Proteção de páginas e controle de acesso.
-
-### 💳 Gerenciamento de contas
-- [ ] Criação de contas bancárias.
-- [ ] Consulta de dados da conta.
-- [ ] Consulta de saldo disponível.
-- [ ] Associação de contas aos respectivos usuários.
-
-### 💰 Operações bancárias
-- [ ] Depósitos.
-- [ ] Saques.
-- [ ] Transferências entre contas.
-- [ ] Validação de saldo disponível.
-- [ ] Registro das operações financeiras.
-
-### 📊 Dashboard e extrato
-- [ ] Dashboard com resumo da conta.
-- [ ] Exibição do saldo atual.
-- [ ] Histórico de transações.
-- [ ] Identificação de depósitos, saques e transferências.
-- [ ] Consulta de movimentações anteriores.
-
-### 🔐 Segurança e qualidade
-- [ ] Criptografia de senhas por meio de hash seguro.
-- [ ] Autenticação e autorização com Spring Security.
-- [ ] Validação de dados de entrada.
-- [ ] Tratamento centralizado de exceções.
-- [ ] Testes automatizados.
-- [ ] Controle de transações para preservar a consistência dos saldos.
-
-*As funcionalidades listadas representam o planejamento do projeto e serão implementadas gradualmente.*
-
----
 
 ## 🛠️ Tecnologias utilizadas
 
@@ -87,54 +50,9 @@ O sistema contará com funcionalidades inspiradas em operações comuns de um ba
 ### Ferramentas
 - **Git** — controle de versão.
 - **GitHub** — hospedagem do código-fonte e documentação.
-- **IntelliJ IDEA ou outra IDE compatível** — ambiente de desenvolvimento.
+- **Vs Code** — ambiente de desenvolvimento.
 
 *As tecnologias serão incorporadas conforme as etapas de implementação avançarem.*
-
----
-
-## 🏗️ Arquitetura da aplicação
-
-O NullBank será organizado utilizando uma arquitetura em camadas, separando as responsabilidades da aplicação para facilitar a manutenção, os testes e a evolução do código.
-
-A estrutura conceitual será composta pelas seguintes camadas:
-
-| Camada | Responsabilidade |
-|---|---|
-| Controller | Receber requisições HTTP e coordenar as respostas da aplicação. |
-| Service | Implementar regras de negócio e validações bancárias. |
-| Repository | Realizar operações de acesso e persistência de dados. |
-| Entity/Model | Representar as entidades e os conceitos do domínio. |
-| Frontend | Apresentar informações e disponibilizar a interface de interação. |
-| Database | Armazenar os dados relacionais utilizando MySQL. |
-
-### Fluxo de funcionamento
-
-1. O usuário interage com uma página HTML.
-2. A aplicação recebe a requisição por meio de um controller.
-3. O service executa as validações e as regras de negócio.
-4. O repository acessa ou modifica os dados persistidos no MySQL.
-5. A aplicação retorna o resultado para a interface do usuário.
-
-Essa separação permite manter as regras bancárias independentes da apresentação visual e do acesso direto aos dados.
-
-## 🗄️ Banco de dados — MySQL
-
-O MySQL será utilizado como banco de dados principal do NullBank, responsável pela persistência das informações necessárias ao funcionamento do sistema.
-
-Entre as principais entidades previstas estão:
-
-- **User:** dados cadastrais e informações relacionadas à autenticação.
-- **Account:** informações da conta bancária, titularidade e saldo.
-- **Transaction:** registros de depósitos, saques e transferências.
-
-O relacionamento entre essas entidades será definido durante a etapa de modelagem do banco de dados.
-
-A integração com Java será realizada utilizando Spring Data JPA, com mapeamento objeto-relacional das entidades.
-
-Para garantir a consistência financeira, as operações que envolvem múltiplas alterações no banco deverão utilizar transações, assegurando que uma operação seja concluída integralmente ou revertida em caso de falha.
-
----
 
 ## 🚀 Como executar o projeto
 
