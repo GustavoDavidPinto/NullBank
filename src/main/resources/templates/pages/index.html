@@ -1,14 +1,135 @@
 <!DOCTYPE html>
-<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+<html lang="pt-BR">
 
 <head>
-    <meta charset="UTF-8">
-    <title>Minha Home</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NullBank — seu banco digital, simples e seguro.">
+  <title>NullBank | Seu banco digital</title>
+  <link rel="stylesheet" href="css/indexStyle.css">
 </head>
 
 <body>
-    <h1>Página inicial funcionando!</h1>
-    <p>Thymeleaf integrado com Spring Boot.</p>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="NullBank - início">
+      <span class="brand-icon" aria-hidden="true">▤</span>
+      <span>Null<span class="accent">Bank</span></span>
+    </a>
+
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav">☰</button>
+
+    <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
+      <a class="active" href="#inicio">Início</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#seguranca">Segurança</a>
+      <a href="#contato">Contato</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="button button-outline button-small" href="#entrar">Entrar</a>
+      <a class="button button-primary button-small" href="#criar-conta">Criar conta</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> Seu banco digital, simples e seguro</p>
+        <h1>Null<span class="accent">Bank</span></h1>
+        <h2>Mais que um banco,<br>uma <span class="accent">experiência completa.</span></h2>
+        <p class="hero-description">Gerencie suas finanças de forma prática, segura e 100% digital. Estamos aqui para
+          facilitar sua vida.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#criar-conta">♟ &nbsp; Criar conta <span
+              aria-hidden="true">→</span></a>
+          <a class="button button-outline" href="#entrar">↪ &nbsp; Entrar</a>
+        </div>
+        <p class="demo-note">Projeto demonstrativo de portfólio — não é um banco real.</p>
+      </div>
+
+      <div class="hero-art" aria-label="Ilustração de um cartão bancário NullBank">
+        <div class="glow glow-one"></div>
+        <div class="bank-building" aria-hidden="true">
+          <div class="roof"></div>
+          <div class="roof-line"></div>
+          <div class="columns"><i></i><i></i><i></i><i></i></div>
+          <div class="building-base"></div>
+        </div>
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="bank-card">
+          <div class="card-top">
+            <div class="chip"><span></span><span></span><span></span><span></span></div>
+            <span class="contactless" aria-hidden="true">)))</span>
+            <div class="card-brand"><span class="mini-bank">▤</span><span>Null<span class="accent">Bank</span></span>
+            </div>
+          </div>
+          <p class="card-number">•••• &nbsp; •••• &nbsp; •••• &nbsp; 2048</p>
+          <div class="card-bottom"><span>CLIENTE NULLBANK</span><span>VIRTUAL</span></div>
+        </div>
+        <div class="floating-badge"><span class="status-dot"></span> Simples. Digital. Seu.</div>
+      </div>
+    </section>
+
+    <section class="features section-wrap" id="servicos" aria-label="Vantagens NullBank">
+      <article class="feature-card" id="seguranca">
+        <div class="feature-icon" aria-hidden="true">◇</div>
+        <div>
+          <h3>Segurança em primeiro lugar</h3>
+          <p>Seus dados protegidos com boas práticas de segurança.</p>
+        </div>
+      </article>
+      <article class="feature-card">
+        <div class="feature-icon bolt" aria-hidden="true">ϟ</div>
+        <div>
+          <h3>Transações práticas</h3>
+          <p>Uma experiência simples para acompanhar suas movimentações.</p>
+        </div>
+      </article>
+      <article class="feature-card">
+        <div class="feature-icon phone" aria-hidden="true">▯</div>
+        <div>
+          <h3>Acesso digital</h3>
+          <p>Consulte suas informações de diferentes tamanhos de tela.</p>
+        </div>
+      </article>
+      <article class="feature-card" id="contato">
+        <div class="feature-icon" aria-hidden="true">◌</div>
+        <div>
+          <h3>Experiência intuitiva</h3>
+          <p>Interface clara, organizada e fácil de navegar.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="about section-wrap" id="sobre">
+      <p class="section-kicker">SOBRE O PROJETO</p>
+      <h2>Controle financeiro com <span class="accent">clareza.</span></h2>
+      <p>O NullBank é um projeto de portfólio desenvolvido para estudar Java, Spring Boot, HTML, CSS e MySQL. As
+        funcionalidades bancárias serão construídas gradualmente.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#inicio"><span class="brand-icon" aria-hidden="true">▤</span><span>Null<span
+          class="accent">Bank</span></span></a>
+    <p>Construindo uma experiência financeira mais simples.</p>
+    <span class="footer-label">Projeto educacional</span>
+  </footer>
+
+  <script>
+    const menuButton = document.querySelector('.menu-toggle');
+    const navigation = document.querySelector('.main-nav');
+    menuButton.addEventListener('click', () => {
+      const isOpen = navigation.classList.toggle('is-open');
+      menuButton.setAttribute('aria-expanded', String(isOpen));
+    });
+    navigation.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      navigation.classList.remove('is-open');
+      menuButton.setAttribute('aria-expanded', 'false');
+    }));
+  </script>
 </body>
 
 </html>

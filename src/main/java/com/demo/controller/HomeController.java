@@ -12,8 +12,5 @@ public class HomeController {
         return "pages/index";
     }
 
-    @GetMapping("/save")
-    public String save() {
-        return "pages/save";
-    }
+    
 }

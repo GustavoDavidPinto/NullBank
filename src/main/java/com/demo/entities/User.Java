@@ -6,7 +6,7 @@ public class User{
     private String name;
     private String cpf;
     private Interge idade;
-    private String endereco;
+    private String address;
 
 
 
