@@ -2,134 +2,577 @@
 <html lang="pt-BR">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="NullBank — seu banco digital, simples e seguro.">
-  <title>NullBank | Seu banco digital</title>
-  <link rel="stylesheet" href="css/indexStyle.css">
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <meta content="NullBank &mdash; seu banco digital, simples e seguro." name="description" />
+  <meta content="dark light" name="color-scheme" />
+  <title>
+    NullBank | Seu banco digital
+  </title>
+  <link href="../css/indexStyle.css" rel="stylesheet" />
 </head>
 
 <body>
   <header class="site-header">
-    <a class="brand" href="#inicio" aria-label="NullBank - início">
-      <span class="brand-icon" aria-hidden="true">▤</span>
-      <span>Null<span class="accent">Bank</span></span>
+    <a aria-label="NullBank - in&iacute;cio" class="brand" href="#inicio">
+      <span aria-hidden="true" class="brand-icon">
+        ▤
+      </span>
+      <span>
+        Null
+        <span class="accent">
+          Bank
+        </span>
+      </span>
     </a>
-
-    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav">☰</button>
-
-    <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
-      <a class="active" href="#inicio">Início</a>
-      <a href="#sobre">Sobre</a>
-      <a href="#servicos">Serviços</a>
-      <a href="#seguranca">Segurança</a>
-      <a href="#contato">Contato</a>
+    <input aria-label="Abrir menu de navega&ccedil;&atilde;o" class="menu-checkbox" id="menu-toggle" type="checkbox" />
+    <label aria-hidden="true" class="menu-toggle" for="menu-toggle">
+      ☰
+    </label>
+    <nav aria-label="Navega&ccedil;&atilde;o principal" class="main-nav" id="main-nav">
+      <a class="active" href="#inicio">
+        <span class="lang-pt">
+          In&iacute;cio
+        </span>
+        <span class="lang-en">
+          Home
+        </span>
+        <span class="lang-es">
+          Inicio
+        </span>
+      </a>
+      <a href="#sobre">
+        <span class="lang-pt">
+          Sobre
+        </span>
+        <span class="lang-en">
+          About
+        </span>
+        <span class="lang-es">
+          Acerca de
+        </span>
+      </a>
+      <a href="#servicos">
+        <span class="lang-pt">
+          Servi&ccedil;os
+        </span>
+        <span class="lang-en">
+          Services
+        </span>
+        <span class="lang-es">
+          Servicios
+        </span>
+      </a>
+      <a href="#seguranca">
+        <span class="lang-pt">
+          Seguran&ccedil;a
+        </span>
+        <span class="lang-en">
+          Security
+        </span>
+        <span class="lang-es">
+          Seguridad
+        </span>
+      </a>
+      <a href="#contato">
+        <span class="lang-pt">
+          Contato
+        </span>
+        <span class="lang-en">
+          Contact
+        </span>
+        <span class="lang-es">
+          Contacto
+        </span>
+      </a>
     </nav>
-
     <div class="header-actions">
-      <a class="button button-outline button-small" href="#entrar">Entrar</a>
-      <a class="button button-primary button-small" href="#criar-conta">Criar conta</a>
+      <div class="preference-actions">
+        <fieldset class="preference-group theme-options">
+          <legend>
+            <span aria-hidden="true">
+              ◐
+            </span>
+            Tema
+          </legend>
+          <input checked="" id="theme-system" name="theme" type="radio" />
+          <label for="theme-system">
+            Sistema
+          </label>
+          <input id="theme-dark" name="theme" type="radio" />
+          <label for="theme-dark">
+            Escuro
+          </label>
+          <input id="theme-light" name="theme" type="radio" />
+          <label for="theme-light">
+            Claro
+          </label>
+        </fieldset>
+        <fieldset class="preference-group language-options">
+          <legend>
+            <span aria-hidden="true">
+              文
+            </span>
+            Idioma
+          </legend>
+          <input checked="" id="lang-pt" name="language" type="radio" />
+          <label for="lang-pt">
+            PT
+          </label>
+          <input id="lang-en" name="language" type="radio" />
+          <label for="lang-en">
+            EN
+          </label>
+          <input id="lang-es" name="language" type="radio" />
+          <label for="lang-es">
+            ES
+          </label>
+        </fieldset>
+      </div>
+      <a class="button button-outline button-small" href="#entrar">
+        <span class="lang-pt">
+          Entrar
+        </span>
+        <span class="lang-en">
+          Log in
+        </span>
+        <span class="lang-es">
+          Iniciar sesi&oacute;n
+        </span>
+      </a>
+      <a class="button button-primary button-small" href="#criar-conta">
+        <span class="lang-pt">
+          Criar conta
+        </span>
+        <span class="lang-en">
+          Open account
+        </span>
+        <span class="lang-es">
+          Abrir cuenta
+        </span>
+      </a>
     </div>
   </header>
-
   <main>
     <section class="hero section-wrap" id="inicio">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> Seu banco digital, simples e seguro</p>
-        <h1>Null<span class="accent">Bank</span></h1>
-        <h2>Mais que um banco,<br>uma <span class="accent">experiência completa.</span></h2>
-        <p class="hero-description">Gerencie suas finanças de forma prática, segura e 100% digital. Estamos aqui para
-          facilitar sua vida.</p>
+        <p class="eyebrow">
+          <span class="status-dot">
+          </span>
+          <span>
+            <span class="lang-pt">
+              Seu banco digital, simples e seguro
+            </span>
+            <span class="lang-en">
+              Your digital bank, simple and secure
+            </span>
+            <span class="lang-es">
+              Tu banco digital, simple y seguro
+            </span>
+          </span>
+        </p>
+        <h1>
+          Null
+          <span class="accent">
+            Bank
+          </span>
+        </h1>
+        <h2>
+          <span>
+            <span class="lang-pt">
+              Mais que um banco,
+            </span>
+            <span class="lang-en">
+              More than a bank,
+            </span>
+            <span class="lang-es">
+              M&aacute;s que un banco,
+            </span>
+          </span>
+          <br />
+          <span>
+            <span class="lang-pt">
+              uma
+            </span>
+            <span class="lang-en">
+              a
+            </span>
+            <span class="lang-es">
+              una
+            </span>
+          </span>
+          <span class="accent">
+            <span class="lang-pt">
+              experi&ecirc;ncia completa.
+            </span>
+            <span class="lang-en">
+              complete experience.
+            </span>
+            <span class="lang-es">
+              experiencia completa.
+            </span>
+          </span>
+        </h2>
+        <p class="hero-description">
+          <span class="lang-pt">
+            Gerencie suas finan&ccedil;as de forma pr&aacute;tica, segura e 100% digital. Estamos aqui para facilitar
+            sua vida.
+          </span>
+          <span class="lang-en">
+            Manage your finances in a practical, secure, and 100% digital way. We are here to make life easier.
+          </span>
+          <span class="lang-es">
+            Gestiona tus finanzas de forma pr&aacute;ctica, segura y 100% digital. Estamos aqu&iacute; para facilitarte
+            la vida.
+          </span>
+        </p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#criar-conta">♟ &nbsp; Criar conta <span
-              aria-hidden="true">→</span></a>
-          <a class="button button-outline" href="#entrar">↪ &nbsp; Entrar</a>
+          <a class="button button-primary" href="#criar-conta">
+            <span aria-hidden="true">
+              ♟
+            </span>
+            <span>
+              <span class="lang-pt">
+                Criar conta
+              </span>
+              <span class="lang-en">
+                Open account
+              </span>
+              <span class="lang-es">
+                Abrir cuenta
+              </span>
+            </span>
+            <span aria-hidden="true">
+              &rarr;
+            </span>
+          </a>
+          <a class="button button-outline" href="#entrar">
+            <span aria-hidden="true">
+              &rarrhk;
+            </span>
+            <span>
+              <span class="lang-pt">
+                Entrar
+              </span>
+              <span class="lang-en">
+                Log in
+              </span>
+              <span class="lang-es">
+                Iniciar sesi&oacute;n
+              </span>
+            </span>
+          </a>
         </div>
-        <p class="demo-note">Projeto demonstrativo de portfólio — não é um banco real.</p>
+        <p class="demo-note">
+          <span class="lang-pt">
+            Projeto demonstrativo de portf&oacute;lio &mdash; n&atilde;o &eacute; um banco real.
+          </span>
+          <span class="lang-en">
+            Portfolio demo project &mdash; not a real bank.
+          </span>
+          <span class="lang-es">
+            Proyecto de demostraci&oacute;n para portafolio &mdash; no es un banco real.
+          </span>
+        </p>
       </div>
-
-      <div class="hero-art" aria-label="Ilustração de um cartão bancário NullBank">
-        <div class="glow glow-one"></div>
-        <div class="bank-building" aria-hidden="true">
-          <div class="roof"></div>
-          <div class="roof-line"></div>
-          <div class="columns"><i></i><i></i><i></i><i></i></div>
-          <div class="building-base"></div>
+      <div aria-label="Ilustra&ccedil;&atilde;o de um cart&atilde;o banc&aacute;rio NullBank" class="hero-art">
+        <div class="glow glow-one">
         </div>
-        <div class="orbit orbit-one"></div>
-        <div class="orbit orbit-two"></div>
+        <div aria-hidden="true" class="bank-building">
+          <div class="roof">
+          </div>
+          <div class="roof-line">
+          </div>
+          <div class="columns">
+            <i>
+            </i>
+            <i>
+            </i>
+            <i>
+            </i>
+            <i>
+            </i>
+          </div>
+          <div class="building-base">
+          </div>
+        </div>
+        <div class="orbit orbit-one">
+        </div>
+        <div class="orbit orbit-two">
+        </div>
         <div class="bank-card">
           <div class="card-top">
-            <div class="chip"><span></span><span></span><span></span><span></span></div>
-            <span class="contactless" aria-hidden="true">)))</span>
-            <div class="card-brand"><span class="mini-bank">▤</span><span>Null<span class="accent">Bank</span></span>
+            <div class="chip">
+              <span>
+              </span>
+              <span>
+              </span>
+              <span>
+              </span>
+              <span>
+              </span>
+            </div>
+            <span aria-hidden="true" class="contactless">
+              )))
+            </span>
+            <div class="card-brand">
+              <span class="mini-bank">
+                ▤
+              </span>
+              <span>
+                Null
+                <span class="accent">
+                  Bank
+                </span>
+              </span>
             </div>
           </div>
-          <p class="card-number">•••• &nbsp; •••• &nbsp; •••• &nbsp; 2048</p>
-          <div class="card-bottom"><span>CLIENTE NULLBANK</span><span>VIRTUAL</span></div>
+          <p class="card-number">
+            &bull;&bull;&bull;&bull; &nbsp; &bull;&bull;&bull;&bull; &nbsp; &bull;&bull;&bull;&bull; &nbsp; 2048
+          </p>
+          <div class="card-bottom">
+            <span>
+              <span class="lang-pt">
+                CLIENTE NULLBANK
+              </span>
+              <span class="lang-en">
+                NULLBANK CUSTOMER
+              </span>
+              <span class="lang-es">
+                CLIENTE NULLBANK
+              </span>
+            </span>
+            <span>
+              <span class="lang-pt">
+                VIRTUAL
+              </span>
+              <span class="lang-en">
+                VIRTUAL
+              </span>
+              <span class="lang-es">
+                VIRTUAL
+              </span>
+            </span>
+          </div>
         </div>
-        <div class="floating-badge"><span class="status-dot"></span> Simples. Digital. Seu.</div>
+        <div class="floating-badge">
+          <span class="status-dot">
+          </span>
+          <span>
+            <span class="lang-pt">
+              Simples. Digital. Seu.
+            </span>
+            <span class="lang-en">
+              Simple. Digital. Yours.
+            </span>
+            <span class="lang-es">
+              Simple. Digital. Tuyo.
+            </span>
+          </span>
+        </div>
       </div>
     </section>
-
-    <section class="features section-wrap" id="servicos" aria-label="Vantagens NullBank">
+    <section aria-label="Vantagens NullBank" class="features section-wrap" id="servicos">
       <article class="feature-card" id="seguranca">
-        <div class="feature-icon" aria-hidden="true">◇</div>
+        <div aria-hidden="true" class="feature-icon">
+          ◇
+        </div>
         <div>
-          <h3>Segurança em primeiro lugar</h3>
-          <p>Seus dados protegidos com boas práticas de segurança.</p>
+          <h3>
+            <span class="lang-pt">
+              Seguran&ccedil;a em primeiro lugar
+            </span>
+            <span class="lang-en">
+              Security comes first
+            </span>
+            <span class="lang-es">
+              La seguridad es lo primero
+            </span>
+          </h3>
+          <p>
+            <span class="lang-pt">
+              Seus dados protegidos com boas pr&aacute;ticas de seguran&ccedil;a.
+            </span>
+            <span class="lang-en">
+              Your data is protected through security best practices.
+            </span>
+            <span class="lang-es">
+              Tus datos est&aacute;n protegidos con buenas pr&aacute;cticas de seguridad.
+            </span>
+          </p>
         </div>
       </article>
       <article class="feature-card">
-        <div class="feature-icon bolt" aria-hidden="true">ϟ</div>
+        <div aria-hidden="true" class="feature-icon bolt">
+          ϟ
+        </div>
         <div>
-          <h3>Transações práticas</h3>
-          <p>Uma experiência simples para acompanhar suas movimentações.</p>
+          <h3>
+            <span class="lang-pt">
+              Transa&ccedil;&otilde;es pr&aacute;ticas
+            </span>
+            <span class="lang-en">
+              Easy transactions
+            </span>
+            <span class="lang-es">
+              Transacciones sencillas
+            </span>
+          </h3>
+          <p>
+            <span class="lang-pt">
+              Uma experi&ecirc;ncia simples para acompanhar suas movimenta&ccedil;&otilde;es.
+            </span>
+            <span class="lang-en">
+              A simple experience to keep track of your activity.
+            </span>
+            <span class="lang-es">
+              Una experiencia simple para seguir tus movimientos.
+            </span>
+          </p>
         </div>
       </article>
       <article class="feature-card">
-        <div class="feature-icon phone" aria-hidden="true">▯</div>
+        <div aria-hidden="true" class="feature-icon phone">
+          ▯
+        </div>
         <div>
-          <h3>Acesso digital</h3>
-          <p>Consulte suas informações de diferentes tamanhos de tela.</p>
+          <h3>
+            <span class="lang-pt">
+              Acesso digital
+            </span>
+            <span class="lang-en">
+              Digital access
+            </span>
+            <span class="lang-es">
+              Acceso digital
+            </span>
+          </h3>
+          <p>
+            <span class="lang-pt">
+              Consulte suas informa&ccedil;&otilde;es em diferentes tamanhos de tela.
+            </span>
+            <span class="lang-en">
+              Access your information on screens of different sizes.
+            </span>
+            <span class="lang-es">
+              Consulta tu informaci&oacute;n en pantallas de distintos tama&ntilde;os.
+            </span>
+          </p>
         </div>
       </article>
       <article class="feature-card" id="contato">
-        <div class="feature-icon" aria-hidden="true">◌</div>
+        <div aria-hidden="true" class="feature-icon">
+          ◌
+        </div>
         <div>
-          <h3>Experiência intuitiva</h3>
-          <p>Interface clara, organizada e fácil de navegar.</p>
+          <h3>
+            <span class="lang-pt">
+              Experi&ecirc;ncia intuitiva
+            </span>
+            <span class="lang-en">
+              Intuitive experience
+            </span>
+            <span class="lang-es">
+              Experiencia intuitiva
+            </span>
+          </h3>
+          <p>
+            <span class="lang-pt">
+              Interface clara, organizada e f&aacute;cil de navegar.
+            </span>
+            <span class="lang-en">
+              A clear, organized, easy-to-navigate interface.
+            </span>
+            <span class="lang-es">
+              Una interfaz clara, organizada y f&aacute;cil de navegar.
+            </span>
+          </p>
         </div>
       </article>
     </section>
-
     <section class="about section-wrap" id="sobre">
-      <p class="section-kicker">SOBRE O PROJETO</p>
-      <h2>Controle financeiro com <span class="accent">clareza.</span></h2>
-      <p>O NullBank é um projeto de portfólio desenvolvido para estudar Java, Spring Boot, HTML, CSS e MySQL. As
-        funcionalidades bancárias serão construídas gradualmente.</p>
+      <p class="section-kicker">
+        <span class="lang-pt">
+          SOBRE O PROJETO
+        </span>
+        <span class="lang-en">
+          ABOUT THE PROJECT
+        </span>
+        <span class="lang-es">
+          SOBRE EL PROYECTO
+        </span>
+      </p>
+      <h2>
+        <span class="lang-pt">
+          Controle financeiro com
+          <span class="accent">
+            clareza.
+          </span>
+        </span>
+        <span class="lang-en">
+          Financial control with
+          <span class="accent">
+            clarity.
+          </span>
+        </span>
+        <span class="lang-es">
+          Control financiero con
+          <span class="accent">
+            claridad.
+          </span>
+        </span>
+      </h2>
+      <p>
+        <span class="lang-pt">
+          O NullBank &eacute; um projeto de portf&oacute;lio desenvolvido para estudar Java, Spring Boot, HTML, CSS e
+          MySQL. As funcionalidades banc&aacute;rias ser&atilde;o constru&iacute;das gradualmente.
+        </span>
+        <span class="lang-en">
+          NullBank is a portfolio project built to practice Java, Spring Boot, HTML, CSS, and MySQL. Banking features
+          will be developed gradually.
+        </span>
+        <span class="lang-es">
+          NullBank es un proyecto de portafolio creado para practicar Java, Spring Boot, HTML, CSS y MySQL. Las
+          funciones bancarias se desarrollar&aacute;n gradualmente.
+        </span>
+      </p>
     </section>
   </main>
-
   <footer class="site-footer">
-    <a class="brand footer-brand" href="#inicio"><span class="brand-icon" aria-hidden="true">▤</span><span>Null<span
-          class="accent">Bank</span></span></a>
-    <p>Construindo uma experiência financeira mais simples.</p>
-    <span class="footer-label">Projeto educacional</span>
+    <a aria-label="NullBank - in&iacute;cio" class="brand footer-brand" href="#inicio">
+      <span aria-hidden="true" class="brand-icon">
+        ▤
+      </span>
+      <span>
+        Null
+        <span class="accent">
+          Bank
+        </span>
+      </span>
+    </a>
+    <p>
+      <span class="lang-pt">
+        Construindo uma experi&ecirc;ncia financeira mais simples.
+      </span>
+      <span class="lang-en">
+        Building a simpler financial experience.
+      </span>
+      <span class="lang-es">
+        Construyendo una experiencia financiera m&aacute;s sencilla.
+      </span>
+    </p>
+    <span class="footer-label">
+      <span class="lang-pt">
+        Projeto educacional
+      </span>
+      <span class="lang-en">
+        Educational project
+      </span>
+      <span class="lang-es">
+        Proyecto educativo
+      </span>
+    </span>
   </footer>
-
-  <script>
-    const menuButton = document.querySelector('.menu-toggle');
-    const navigation = document.querySelector('.main-nav');
-    menuButton.addEventListener('click', () => {
-      const isOpen = navigation.classList.toggle('is-open');
-      menuButton.setAttribute('aria-expanded', String(isOpen));
-    });
-    navigation.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-      navigation.classList.remove('is-open');
-      menuButton.setAttribute('aria-expanded', 'false');
-    }));
-  </script>
 </body>
 
 </html>

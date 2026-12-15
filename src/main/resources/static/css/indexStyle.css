@@ -610,7 +610,7 @@ a {
     gap: 0;
   }
 
-  .main-nav.is-open {
+  body:has(#menu-toggle:checked) .main-nav {
     display: flex;
   }
 
@@ -713,5 +713,460 @@ a {
   *::after {
     transition-duration: .01ms !important;
     animation-duration: .01ms !important;
+  }
+}
+
+/* Controles de tema e idioma */
+.preference-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.preference-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 40px;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  color: var(--text);
+  background: var(--panel);
+  font: inherit;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color .2s ease, background .2s ease, transform .2s ease;
+}
+
+.preference-button:hover {
+  border-color: var(--green);
+  transform: translateY(-1px);
+}
+
+.preference-button span:first-child {
+  color: var(--green);
+  font-size: 15px;
+}
+
+/* Tema claro: o verde continua sendo a cor de destaque do NullBank. */
+html:has(#theme-light:checked) {
+  color-scheme: light;
+  --bg: #f3f8f3;
+  --bg-soft: #eaf3e9;
+  --panel: rgba(255, 255, 255, .88);
+  --green: #348b27;
+  --green-bright: #4da936;
+  --green-dark: #28721f;
+  --text: #152219;
+  --muted: #536257;
+  --border: rgba(52, 139, 39, .22);
+}
+
+html:has(#theme-light:checked) body {
+  background: radial-gradient(ellipse at 75% 38%, rgba(104, 190, 91, .16), transparent 38%), var(--bg);
+  color: var(--text);
+}
+
+html:has(#theme-light:checked) .site-header {
+  background: rgba(248, 252, 247, .94);
+  border-bottom-color: rgba(52, 139, 39, .3);
+}
+
+html:has(#theme-light:checked) .main-nav a {
+  color: #405045;
+}
+
+html:has(#theme-light:checked) .main-nav a:hover,
+html:has(#theme-light:checked) .main-nav a.active {
+  color: var(--green);
+}
+
+html:has(#theme-light:checked) .button-primary {
+  color: #fff;
+}
+
+html:has(#theme-light:checked) .button-primary:hover {
+  background: #287a20;
+}
+
+html:has(#theme-light:checked) .button-outline {
+  background: rgba(255, 255, 255, .75);
+  border-color: #5b9f4c;
+  color: #203123;
+}
+
+html:has(#theme-light:checked) .eyebrow {
+  background: rgba(76, 157, 61, .12);
+  color: #315e2b;
+}
+
+html:has(#theme-light:checked) .hero-description {
+  color: #536257;
+}
+
+html:has(#theme-light:checked) .demo-note {
+  color: #647466;
+}
+
+html:has(#theme-light:checked) .bank-building {
+  opacity: .2;
+}
+
+html:has(#theme-light:checked) .bank-card {
+  background: linear-gradient(135deg, #5da74c, #183d22 48%, #102817);
+  color: #f4fff1;
+}
+
+html:has(#theme-light:checked) .floating-badge {
+  background: rgba(255, 255, 255, .94);
+  color: #203123;
+  border-color: rgba(52, 139, 39, .25);
+}
+
+html:has(#theme-light:checked) .feature-card {
+  background: linear-gradient(145deg, rgba(255, 255, 255, .96), rgba(231, 243, 228, .9));
+  border-color: rgba(52, 139, 39, .14);
+  box-shadow: 0 8px 24px rgba(35, 75, 31, .04);
+}
+
+html:has(#theme-light:checked) .feature-card p,
+html:has(#theme-light:checked) .about>p:last-child {
+  color: #536257;
+}
+
+html:has(#theme-light:checked) .site-footer {
+  background: rgba(232, 242, 230, .9);
+  border-top-color: rgba(52, 139, 39, .17);
+}
+
+html:has(#theme-light:checked) .site-footer p {
+  color: #536257;
+  border-left-color: #c5d7c1;
+}
+
+html:has(#theme-light:checked) .footer-label {
+  color: #647466;
+}
+
+html:has(#theme-light:checked) body:has(#menu-toggle:checked) .main-nav {
+  background: #f7fbf6;
+}
+
+/* Quando Sistema estiver selecionado, use automaticamente a preferência do dispositivo. */
+@media (prefers-color-scheme: light) {
+  html:has(#theme-system:checked) {
+    color-scheme: light;
+    --bg: #f3f8f3;
+    --bg-soft: #eaf3e9;
+    --panel: rgba(255, 255, 255, .88);
+    --green: #348b27;
+    --green-bright: #4da936;
+    --green-dark: #28721f;
+    --text: #152219;
+    --muted: #536257;
+    --border: rgba(52, 139, 39, .22);
+  }
+
+  html:has(#theme-system:checked) body {
+    background: radial-gradient(ellipse at 75% 38%, rgba(104, 190, 91, .16), transparent 38%), var(--bg);
+    color: var(--text);
+  }
+
+  html:has(#theme-system:checked) .site-header {
+    background: rgba(248, 252, 247, .94);
+    border-bottom-color: rgba(52, 139, 39, .3);
+  }
+
+  html:has(#theme-system:checked) .main-nav a {
+    color: #405045;
+  }
+
+  html:has(#theme-system:checked) .main-nav a:hover,
+  html:has(#theme-system:checked) .main-nav a.active {
+    color: var(--green);
+  }
+
+  html:has(#theme-system:checked) .button-primary {
+    color: #fff;
+  }
+
+  html:has(#theme-system:checked) .button-outline {
+    background: rgba(255, 255, 255, .75);
+    border-color: #5b9f4c;
+    color: #203123;
+  }
+
+  html:has(#theme-system:checked) .eyebrow {
+    background: rgba(76, 157, 61, .12);
+    color: #315e2b;
+  }
+
+  html:has(#theme-system:checked) .hero-description,
+  html:has(#theme-system:checked) .demo-note,
+  html:has(#theme-system:checked) .feature-card p,
+  html:has(#theme-system:checked) .about>p:last-child {
+    color: #536257;
+  }
+
+  html:has(#theme-system:checked) .bank-building {
+    opacity: .2;
+  }
+
+  html:has(#theme-system:checked) .bank-card {
+    background: linear-gradient(135deg, #5da74c, #183d22 48%, #102817);
+    color: #f4fff1;
+  }
+
+  html:has(#theme-system:checked) .floating-badge {
+    background: rgba(255, 255, 255, .94);
+    color: #203123;
+    border-color: rgba(52, 139, 39, .25);
+  }
+
+  html:has(#theme-system:checked) .feature-card {
+    background: linear-gradient(145deg, rgba(255, 255, 255, .96), rgba(231, 243, 228, .9));
+    border-color: rgba(52, 139, 39, .14);
+    box-shadow: 0 8px 24px rgba(35, 75, 31, .04);
+  }
+
+  html:has(#theme-system:checked) .site-footer {
+    background: rgba(232, 242, 230, .9);
+    border-top-color: rgba(52, 139, 39, .17);
+  }
+
+  html:has(#theme-system:checked) .site-footer p {
+    color: #536257;
+    border-left-color: #c5d7c1;
+  }
+
+  html:has(#theme-system:checked) .footer-label {
+    color: #647466;
+  }
+
+  html:has(#theme-system:checked) body:has(#menu-toggle:checked) .main-nav {
+    background: #f7fbf6;
+  }
+}
+
+@media (max-width: 1050px) {
+  .site-header {
+    flex-wrap: wrap;
+  }
+
+  .main-nav {
+    margin-left: auto;
+  }
+
+  .header-actions {
+    gap: 7px;
+  }
+
+  .preference-button {
+    padding-inline: 8px;
+  }
+}
+
+@media (max-width: 760px) {
+  .site-header {
+    flex-wrap: wrap;
+  }
+
+  .header-actions {
+    display: flex;
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+
+  .preference-actions {
+    flex: 1 1 100%;
+    justify-content: flex-end;
+  }
+
+  .preference-button {
+    flex: 1;
+  }
+
+  .header-actions>.button {
+    flex: 1;
+  }
+
+  .menu-toggle {
+    order: 2;
+  }
+
+  .main-nav {
+    order: 4;
+  }
+}
+
+
+/* Controles sem JavaScript: radio buttons estilizados como seletores. */
+.menu-checkbox {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.menu-checkbox:focus-visible+.menu-toggle {
+  outline: 2px solid var(--green);
+  outline-offset: 3px;
+}
+
+.preference-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.preference-group {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  min-width: 0;
+  margin: 0;
+  padding: 4px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.preference-group legend {
+  float: left;
+  padding: 0 5px;
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.preference-group legend span {
+  color: var(--green);
+  font-size: 14px;
+}
+
+.preference-group input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.preference-group label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 29px;
+  padding: 5px 8px;
+  border-radius: 8px;
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.preference-group input:checked+label {
+  color: #08130a;
+  background: var(--green);
+}
+
+.preference-group input:focus-visible+label {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+
+.lang-en,
+.lang-es {
+  display: none;
+}
+
+body:has(#lang-en:checked) .lang-pt,
+body:has(#lang-en:checked) .lang-es,
+body:has(#lang-es:checked) .lang-pt,
+body:has(#lang-es:checked) .lang-en {
+  display: none !important;
+}
+
+body:has(#lang-en:checked) .lang-en,
+body:has(#lang-es:checked) .lang-es {
+  display: initial;
+}
+
+html:has(#theme-dark:checked) {
+  color-scheme: dark;
+}
+
+html:has(#theme-light:checked) {
+  color-scheme: light;
+}
+
+@media (max-width: 1050px) {
+  .site-header {
+    flex-wrap: wrap;
+  }
+
+  .main-nav {
+    margin-left: auto;
+  }
+
+  .header-actions {
+    gap: 7px;
+  }
+
+  .preference-group label {
+    padding-inline: 6px;
+  }
+}
+
+@media (max-width: 760px) {
+  .site-header {
+    flex-wrap: wrap;
+  }
+
+  .menu-toggle {
+    order: 2;
+  }
+
+  .main-nav {
+    order: 4;
+  }
+
+  .header-actions {
+    display: flex;
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+
+  .preference-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .preference-group {
+    flex: 1;
+    justify-content: center;
+  }
+
+  .preference-group label {
+    flex: 1;
+  }
+
+  .header-actions>.button {
+    flex: 1;
+  }
+
+  .main-nav {
+    display: none;
+  }
+
+  body:has(#menu-toggle:checked) .main-nav {
+    display: flex;
   }
 }
